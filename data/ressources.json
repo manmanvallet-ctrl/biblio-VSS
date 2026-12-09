@@ -1380,5 +1380,98 @@
     "image_credit": "Apple Podcasts",
     "intensite": 2,
     "lien": "https://www.radiofrance.fr/franceculture/podcasts/les-pieds-sur-terre/les-pieds-sur-terre-emission-du-lundi-09-mars-2026-6534825"
+  },
+  {
+    "id": "livre-hingray-trauma",
+    "titre": "Le trauma ? Comment s'en sortir",
+    "auteur": "Coraline Hingray, Wissam El-Hage, Matthieu Dezarmenien",
+    "isbn": "9782807329409",
+    "annee": 2020,
+    "categorie": "livre",
+    "themes": [
+      "psychotraumatisme",
+      "soins",
+      "reconstruction",
+      "proches"
+    ],
+    "resume": "Guide pratique écrit par des psychiatres spécialistes du psychotraumatisme, pour les personnes qui ont vécu un traumatisme (agression, viol, maltraitance, accident…) et pour leur entourage. Il avance en trois étapes : comprendre ses réactions, agir sur ses émotions et ses pensées, puis choisir un traitement (EMDR, TCC, hypnose, médicaments…), avec des témoignages, des exercices et un cahier téléchargeable.",
+    "presentation": {
+      "texte": "Ce livre aidera les victimes d'un traumatisme (et leur entourage) aux différents moment de la crise (en aigu, en post-immédiat, à plus long terme). Parce que chacun avance à son rythme et a besoin d'être rassuré et aidé, ce livre et très pratique proposera un trajet à la carte propre à chacun... un véritable guide vers la libération !\n\nSe libérer du poids des traumatismes et s’en sortir, c’est possible ! Et à votre portée…\n\nUn traumatisme peut arriver à n’importe qui, n’importe où, n’importe quand. Une agression, un accident, un attentat, un deuil, un viol ou même de la maltraitance… On n’y pense pas, mais lorsque cela arrive, la personne se retrouve dévastée et démunie. Elle ne sait que faire, à qui s’adresser, où trouver des réponses et encore moins comment s’en sortir.\n\nFondé sur la longue expérience des auteurs, Le trauma, comment s’en sortir ? répond aux besoins concrets des victimes de traumatisme·s (et de leur entourage). Richement illustré, il propose un chemin en trois étapes :\n• COMPRENDRE mes réactions et mes symptômes.\n• AGIR sur mes émotions, mes pensées, ma vie en étant guidé·e sur le chemin de la guérison.\n• TRAITER ! Quand me faire aider ? Quels traitements existent ? Comment choisir ce qui me correspond le mieux (EMDR, TCC, hypnose, médicaments…) ?\n\nDécouvrez\n• 50 conseils de psy\n• + de 130 témoignages\n• + de 50 exercices et compléments numériques (audios, vidéos, PDF…)\n\nPour que chacun puisse avancer à son rythme, le livre est accompagné d’un cahier téléchargeable avec de nombreuses propositions d’exercices.",
+      "source": "Présentation de l'éditeur (De Boeck Supérieur)",
+      "url": "https://www.librairiesindependantes.com/product/9782807329409/"
+    },
+    "intensite": 1,
+    "image": "images/livre-hingray-trauma.jpg",
+    "image_credit": "Open Library"
+  },
+  {
+    "id": "bd-ras-le-viol",
+    "titre": "Ras le viol. Faire mieux collectivement contre les violences sexuelles",
+    "auteur": "Esther Meunier (scénario), Léa Castor (dessin)",
+    "isbn": "9782017328216",
+    "annee": 2025,
+    "categorie": "bd",
+    "themes": [
+      "prévention",
+      "culture du viol",
+      "justice",
+      "féminisme"
+    ],
+    "resume": "Bande dessinée documentaire : une journaliste et une dessinatrice enquêtent sur les moyens de faire reculer les violences sexuelles. Éducation, sensibilisation, soins, justice, accompagnement des victimes : elles interrogent des militantes, des chercheurs et chercheuses et des soignant·es pour dessiner des pistes de solution.",
+    "presentation": {
+      "texte": "Ras le viol vient répondre à une question cruelle mais réelle : comment faire reculer les violences sexuelles ?\n\nDans nos quotidiens, dans l’actualité, dans nos discussions personnelles et même professionnelles… elles sont partout. Les victimes et les féministes se démènent pour lutter contre la culture du viol et la culture de l’inceste, contre l’omerta, contre l’impunité. Et pourtant, un sentiment d’impuissance généralisée persiste : la justice semble inefficace et aucune réponse valable n’est apportée par la société à ce problème, qui relève de la santé publique.\n\nEsther Meunier (journaliste) et Léa Castor (autrice de BD et illustratrice) ont donc décidé de s’allier pour enquêter et restituer des pistes de solutions en dessins. L'objectif un peu fou : faire réfléchir le plus de personnes possibles pour faire mieux, collectivement, contre les violences sexuelles.\n\nAu fil des pages, elles vont aborder l’éducation, la mixité, la sensibilisation du grand public avec des activistes féministes diverses, du Planning familial de #NousToutes ou encore du Mwasi Collectif, des chercheurs et chercheuses, et des professionnel·les de santé pour réfléchir aux moyens de prévenir ces violences, de gérer leurs conséquences, d’améliorer la justice et l’accompagnement des victimes.\n\nParce qu’elles sont convaincues qu’il n’y a pas de fatalité, Esther et Léa ont pensé cette BD comme une porte d’entrée vers les questions de société que posent les violences sexuelles ainsi qu’une fenêtre sur l’espoir de les endiguer.",
+      "source": "Présentation de l'éditeur (Hachette Pratique)",
+      "url": "https://www.librairiesindependantes.com/product/9782017328216/"
+    },
+    "intensite": 2,
+    "image": "images/bd-ras-le-viol.jpg",
+    "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "livre-vanderkolk-corps",
+    "titre": "Le Corps n'oublie rien",
+    "auteur": "Bessel van der Kolk",
+    "isbn": "9782266300728",
+    "annee": 2014,
+    "categorie": "livre",
+    "themes": [
+      "psychotraumatisme",
+      "mémoire traumatique",
+      "soins",
+      "essai"
+    ],
+    "resume": "Le psychiatre américain, spécialiste du stress post-traumatique, explique comment un traumatisme s'inscrit dans le cerveau et dans le corps, et présente les approches de soin qu'il a explorées. Livre de référence, mais long et dense : il raconte des histoires de patient·es, dont des violences subies dans l'enfance, parfois en détail, et certaines thérapies qu'il met en avant sont discutées par d'autres spécialistes.",
+    "presentation": {
+      "texte": "Bessel van der Kolk, psychiatre américain d'origine néerlandaise, spécialiste du syndrome de stress post-traumatique, professeur de psychiatrie à la Boston University, a fondé le Trauma Center de Boston.\n\nCe livre de référence présente pour la première fois, de façon scientifique, les conséquences des traumatismes.\n\nVous comprendrez enfin ce qui se passe dans le cerveau de quiconque subit des violences et pourquoi il est si difficile de les surmonter. Vous saurez ce qu'est ce fameux Stress Post Traumatique et quelles techniques simples, efficaces et scientifiquement prouvées, peuvent aider les victimes à guérir.\n\nCe livre a été traduit dans plus de 15 langues et a guidé des millions de personnes.\n\nTraduit de l'anglais par Aline Weill",
+      "source": "Présentation de l'éditeur (Pocket)",
+      "url": "https://www.librairiesindependantes.com/product/9782266300728/"
+    },
+    "intensite": 2,
+    "image": "images/livre-vanderkolk-corps.jpg",
+    "image_credit": "Open Library"
+  },
+  {
+    "id": "livre-vermont-corps-amour",
+    "titre": "Corps, amour, sexualité : les 120 questions que vos enfants vont vous poser",
+    "auteur": "Charline Vermont",
+    "isbn": "9782226478450",
+    "annee": 2022,
+    "categorie": "livre",
+    "themes": [
+      "prévention",
+      "enfance",
+      "consentement",
+      "sexualité",
+      "proches"
+    ],
+    "resume": "Guide pour les parents d'enfants de 5 à 14 ans : comment répondre, avec des mots justes et adaptés à l'âge, aux questions sur le corps, l'amour et la sexualité. Parler tôt du corps, de l'intimité et du consentement aide aussi à protéger les enfants des violences sexuelles. Il existe une autre version, pour les adultes : « Corps, amour, sexualité : y'a pas d'âge pour se poser des questions ! » (2023).",
+    "presentation": {
+      "texte": "Beaucoup de parents appréhendent le moment où leur enfant posera des questions sur le corps, l'amour et la sexualité.\n\nQuels mots utiliser ? Comment ne pas trop en dire ? Comment faire pour préserver à la fois mon intimité et celle de l'enfant ? Comment protéger mon enfant ?\n\nRassurez-vous : vous n'êtes plus seul.e.s devant ces peurs ! Pas à pas, vous allez être guidé.e.s pour démarrer la conversation avec votre enfant et créer un espace d'échange bienveillant, dans lequel la parole se libère.\n\nCe livre répond aux 120 questions les plus fréquemment posées par les enfants, sans tabou, avec pédagogie, humour et sérieux ! Les réponses, inclusives et adaptées à la maturité de votre enfant, vous permettront de l'accompagner au mieux dans son développement, afin de l'aider à devenir une personne respectueuse, informée, et bien dans sa peau !\n\nCe livre a été relu et validé par un comité médical et éducatif :\nDr Emma Barron - Pédopsychiatre\nDr Baptiste Beaulieu - Médecin généraliste\nPierre Dubol - Psychologue clinicien, spécialisé en TCC et sexualité\nFrancine Euli - Professeure des écoles\n@jujulagygy - Gynécologue obstétricienne\nMorgan Lucas - Thérapeute, spécialiste du genre",
+      "source": "Présentation de l'éditeur (Albin Michel)",
+      "url": "https://www.librairiesindependantes.com/product/9782226478450/"
+    },
+    "intensite": 1,
+    "image": "images/livre-vermont-corps-amour.jpg",
+    "image_credit": "Librairies indépendantes"
   }
 ]
