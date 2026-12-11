@@ -64,6 +64,7 @@
           <line class="shelf-line" x1="0" y1="72.75" x2="168" y2="72.75"/>
         </svg>
       </div>
+      <div id="protection" class="protection" aria-live="polite"></div>
       <div class="search-wrap">
         <input id="search" type="search" placeholder="Rechercher un titre, un auteur, un thème…" autocomplete="off" aria-label="Rechercher">
       </div>
@@ -73,15 +74,7 @@
       </section>
       <div id="list-banner" class="list-banner" hidden></div>
       <nav id="categories" class="chips" aria-label="Catégories"></nav>
-      <div class="filter-row">
-        <select id="theme-filter" aria-label="Filtrer par thème">
-          <option value="">Tous les thèmes</option>
-        </select>
-        <label class="toggle">
-          <input id="gentle" type="checkbox">
-          <span>Contenus moins durs</span>
-        </label>
-      </div>
+      <div id="theme-row" class="filter-row"></div>
       <div id="active-filters" class="active-filters" hidden></div>
       <div class="list-head">
         <p id="count" class="count" aria-live="polite"></p>
@@ -346,7 +339,20 @@
         <span class="quick-exit exit-sample" aria-hidden="true">Sortie rapide</span>
         <p>Si quelqu'un arrive et que vous ne voulez pas qu'il voie l'application, appuyez sur ce bouton rouge, toujours en haut de l'écran. L'application disparaît aussitôt derrière une page neutre, et le bouton Retour ne permet pas d'y revenir.</p>
       </div>
+      <label class="toggle welcome-protect">
+        <input id="welcome-gentle" type="checkbox">
+        <span><strong>Masquer les contenus les plus durs</strong><br>Vous pourrez changer d'avis à tout moment, en haut de la bibliothèque.</span>
+      </label>
       <button id="welcome-ok" class="btn primary" type="button">J'ai compris</button>
+    </div>
+  </dialog>
+
+  <dialog id="theme-sheet" class="sheet" aria-labelledby="theme-sheet-title">
+    <div class="sheet-body">
+      <button class="quick-exit sheet-exit" type="button" data-exit>Sortie rapide</button>
+      <h2 id="theme-sheet-title">Choisir un thème</h2>
+      <div id="theme-choices" class="theme-choices"></div>
+      <button class="btn" type="button" data-theme-close>Fermer</button>
     </div>
   </dialog>
 

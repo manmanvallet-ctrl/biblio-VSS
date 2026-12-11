@@ -9,7 +9,7 @@ Elle existe sous deux formes, avec le même contenu :
 
 ## Fonctionnalités
 
-- Recherche par titre, auteur ou thème (avec ou sans accents), filtres par catégorie et par thème
+- Recherche par titre, auteur ou thème (avec ou sans accents), filtres par catégorie et par thème en pastilles : un filtre actif affiche son choix et se retire d'une croix
 - **Listes thématiques** : Pour commencer, Pour les ados, Comprendre l'inceste, Le consentement…
 - **Couvertures** générées automatiquement, ou vraies images si vous en ajoutez
 - Onglet **Proposer** : formulaire pour suggérer une ressource, un événement ou une association
@@ -18,7 +18,8 @@ Elle existe sous deux formes, avec le même contenu :
 - **Annuaire d'aide** : lignes d'écoute, associations, groupes de parole, soins, démarches (dont le recueil de preuves sans plainte), avec téléphone, tchat, e-mail et site en un appui
 - Lien pour **témoigner anonymement** sur la plateforme Classés sans suite
 - **Niveau d'intensité** sur chaque fiche ; le résumé des contenus « très forts » est flouté jusqu'à ce qu'on appuie dessus
-- Case « Contenus moins durs » pour masquer les contenus les plus éprouvants
+- Réglage de protection « Masquer les contenus les plus durs », proposé à la première ouverture, mémorisé sur l'appareil et rappelé par un bandeau en haut de la bibliothèque
+- Alerte quand une recherche trouve des ressources masquées par les filtres ou le réglage, et alerte dans « Proposer » quand une ressource est déjà dans la bibliothèque
 - **Sortie rapide** : un bouton toujours visible (ou deux appuis sur Échap) ouvre un site neutre
 - Onglet **Aide** : 17, 114, 3919, 119, Viols Femmes Informations, signalement en ligne, associations
 - Favoris enregistrés uniquement sur l'appareil, aucun compte ni pistage

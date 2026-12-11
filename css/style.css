@@ -251,13 +251,35 @@ a { color: var(--accent); }
 .toggle input[type="checkbox"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .count { color: var(--muted); font-size: .85rem; margin: 8px 0; }
-/* Filtres appliqués : rappel visible au-dessus des résultats */
-.active-filters { margin: 8px 0 0; padding: 10px 12px; border: 1px solid var(--accent); border-radius: var(--radius); }
-.active-title { margin: 0 0 6px; font-size: .85rem; font-weight: 600; }
-.active-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
-.chip-remove { background: var(--accent-soft); min-height: 44px; }
-.active-filters .link-btn { min-height: 44px; }
+/* Réglage de protection : bandeau toujours visible en haut de la bibliothèque */
+.protection {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin: 0 0 12px; padding: 4px 12px; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface); font-size: .9rem; color: var(--muted);
+}
+.protection.on { background: var(--vert-eau-clair); border-color: var(--vert-eau-clair); color: var(--text); }
+.protection-text { display: inline-flex; align-items: center; gap: 8px; }
+.protection-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--vert-eau); flex: none; }
+.protection .link-btn { min-height: 44px; }
+
+/* Pastilles remplies : un filtre actif affiche son choix et se retire d'une croix */
+.chip-set { background: var(--accent-soft); border-color: var(--accent); color: var(--text); font-weight: 600; min-height: 44px; }
+.chip-group { display: inline-flex; gap: 2px; }
+.chip-group .chip-set:first-child { border-radius: 999px 0 0 999px; }
+.chip-x { border-radius: 0 999px 999px 0; min-width: 44px; justify-content: center; padding: 7px 12px; }
+#theme-row .chip { min-height: 44px; }
+.theme-choices { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.chip-count { color: var(--muted); font-size: .8rem; }
+.chip.active .chip-count { color: var(--on-accent); }
+
+/* Résumé des filtres actifs et alerte des résultats masqués */
+.active-filters { margin: 4px 0 0; }
+#theme-row { gap: 8px 10px; }
+#theme-row .link-btn { min-height: 44px; }
+.hidden-note { margin: 8px 0 0; padding: 10px 12px; font-size: .92rem; border-left: 3px solid var(--accent); border-radius: var(--radius); background: var(--surface); }
 .hidden-note .link-btn { display: block; text-align: left; }
+.welcome-protect { align-items: flex-start; margin: 4px 0 16px; color: var(--text); }
+.welcome-protect input[type="checkbox"] { margin-top: 3px; }
 .hidden-note { margin: 8px 0 0; font-size: .92rem; }
 
 /* Cartes */

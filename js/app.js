@@ -93,6 +93,8 @@
   const FAV_KEY = "biblio-vss:favoris";
   const CITY_KEY = "biblio-vss:ville";
   const WELCOME_KEY = "biblio-vss:accueil-vu";
+  // Réglage de protection : masquer les contenus d'intensité très forte. Mémorisé sur l'appareil.
+  const GENTLE_KEY = "biblio-vss:douceur";
 
   const state = {
     items: [], lists: [], list: null, category: "tout", theme: "", query: "", gentle: false,
@@ -210,7 +212,8 @@
   }
 
   // ---------- Filtres ----------
-  const hasFilters = () => state.list || state.category !== "tout" || state.theme || state.query.trim() || state.gentle;
+  // Le réglage de protection (state.gentle) n'est pas un filtre : il est rappelé par son propre bandeau.
+  const hasFilters = () => state.list || state.category !== "tout" || state.theme || state.query.trim();
 
   function filtered() {
     const q = normalize(state.query.trim());
@@ -277,14 +280,60 @@
         <button class="btn" type="button" data-list-close aria-label="Fermer la liste">✕</button>`;
     }
     $("#count").textContent = `${items.length} ressource${items.length > 1 ? "s" : ""}`;
+    renderProtection();
+    renderThemeRow();
     renderActiveFilters(items);
     $("#list").innerHTML = items.length
       ? items.map(cardHtml).join("")
-      : `<li class="empty">Aucun résultat avec ces filtres.</li>`;
+      : `<li class="empty">${hasFilters() ? "Aucun résultat avec ces filtres." : "Aucun résultat."}</li>`;
   }
 
-  // Résumé des filtres actifs : on voit d'un coup d'œil ce qui est appliqué, et on peut tout retirer.
-  // Sans lui, une ressource pouvait sembler absente alors qu'elle était seulement masquée.
+  // Bandeau du réglage de protection, toujours visible en haut de la bibliothèque :
+  // on sait à tout moment si les contenus très durs sont masqués, et on change d'avis en un geste.
+  function renderProtection() {
+    $("#protection").className = `protection${state.gentle ? " on" : ""}`;
+    $("#protection").innerHTML = state.gentle
+      ? `<span class="protection-text"><span class="protection-dot" aria-hidden="true"></span><strong>Contenus très durs masqués</strong></span>
+         <button class="link-btn" type="button" data-protect="off">Les afficher</button>`
+      : `<span class="protection-text">Tous les contenus sont affichés</span>
+         <button class="link-btn" type="button" data-protect="on">Masquer les plus durs</button>`;
+  }
+
+  function setGentle(on) {
+    state.gentle = on;
+    store.set(GENTLE_KEY, on);
+    renderList();
+  }
+
+  // Pastille « Thème » : vide, elle ouvre le choix ; remplie, elle affiche le thème choisi et une croix pour l'enlever.
+  function renderThemeRow() {
+    const theme = state.theme
+      ? `<span class="chip-group">
+          <button class="chip chip-set" type="button" data-theme-open aria-label="Thème : ${escapeHtml(state.theme)}. Changer de thème">Thème : ${escapeHtml(state.theme)}</button>
+          <button class="chip chip-set chip-x" type="button" data-clear="theme" aria-label="Retirer le thème ${escapeHtml(state.theme)}">✕</button>
+        </span>`
+      : `<button class="chip" type="button" data-theme-open aria-haspopup="dialog">Thème <span aria-hidden="true">▾</span></button>`;
+    // Les autres filtres actifs (type, liste) s'affichent à côté, remplis, avec une croix.
+    const others = [
+      state.category !== "tout" && { key: "category", label: CATEGORIES[state.category]?.label || state.category },
+      state.list && { key: "list", label: `Liste : ${state.list.titre}` },
+    ].filter(Boolean);
+    const total = others.length + (state.theme ? 1 : 0);
+    $("#theme-row").innerHTML = theme +
+      others.map((f) => `<button class="chip chip-set" type="button" data-clear="${f.key}" aria-label="Retirer le filtre ${escapeHtml(f.label)}">${escapeHtml(f.label)} <span aria-hidden="true">✕</span></button>`).join("") +
+      (total > 1 ? `<button class="link-btn" type="button" data-clear="all">Tout retirer</button>` : "");
+  }
+
+  function openThemeSheet() {
+    const counts = state.items.reduce((acc, it) => (it.themes.forEach((t) => (acc[t] = (acc[t] || 0) + 1)), acc), {});
+    const themes = Object.keys(counts).sort((a, b) => a.localeCompare(b, "fr"));
+    $("#theme-choices").innerHTML =
+      `<button class="chip${state.theme ? "" : " active"}" type="button" data-theme-pick="" aria-pressed="${!state.theme}">Tous les thèmes</button>` +
+      themes.map((t) => `<button class="chip${t === state.theme ? " active" : ""}" type="button" data-theme-pick="${escapeHtml(t)}" aria-pressed="${t === state.theme}">${escapeHtml(t)} <span class="chip-count">${counts[t]}</span></button>`).join("");
+    $("#theme-sheet").showModal();
+  }
+
+  // Alerte quand la recherche trouve des ressources cachées par les filtres ou le réglage de protection.
   function renderActiveFilters(items) {
     const box = $("#active-filters");
     const q = state.query.trim();
@@ -292,37 +341,35 @@
       state.list && { key: "list", label: `Liste : ${state.list.titre}` },
       state.category !== "tout" && { key: "category", label: CATEGORIES[state.category]?.label || state.category },
       state.theme && { key: "theme", label: `Thème : ${state.theme}` },
-      state.gentle && { key: "gentle", label: "Contenus moins durs" },
     ].filter(Boolean);
-    // Ce que la recherche seule trouverait, sans les autres filtres
     let hidden = [];
-    if (q && active.length) {
+    if (q && (active.length || state.gentle)) {
       const nq = normalize(q);
       const shown = new Set(items.map((it) => it.id));
       hidden = state.items.filter((it) => !shown.has(it.id) &&
         nq.split(/\s+/).every((w) => normalize([it.titre, it.auteur, it.annee, it.resume, ...it.themes].join(" ")).includes(w)));
     }
-    box.hidden = !active.length;
-    if (!active.length) { box.innerHTML = ""; return; }
-    const hard = hidden.filter((it) => it.intensite >= 3).length;
-    box.innerHTML = `
-      <p class="active-title">Filtres appliqués</p>
-      <div class="active-chips">
-        ${active.map((f) => `<button class="chip chip-remove" type="button" data-clear="${f.key}" aria-label="Retirer le filtre ${escapeHtml(f.label)}">${escapeHtml(f.label)} <span aria-hidden="true">✕</span></button>`).join("")}
-        ${active.length > 1 ? `<button class="link-btn" type="button" data-clear="all">Tout retirer</button>` : ""}
-      </div>
-      ${hidden.length ? `<p class="hidden-note">${hidden.length} autre${hidden.length > 1 ? "s" : ""} ressource${hidden.length > 1 ? "s" : ""} correspond${hidden.length > 1 ? "ent" : ""} à « ${escapeHtml(q)} » mais ${hidden.length > 1 ? "sont masquées" : "est masquée"} par ces filtres${hard ? ` (dont ${hard} au contenu très dur)` : ""}.
-        <button class="link-btn" type="button" data-clear="all">Les afficher</button></p>` : ""}`;
+    const hard = state.gentle ? hidden.filter((it) => it.intensite >= 3).length : 0;
+    const onlyProtection = hidden.length && !active.length;
+    const n = hidden.length, pl = n > 1;
+    const hiddenNote = !n ? "" : onlyProtection
+      ? `<p class="hidden-note">${n} ressource${pl ? "s" : ""} correspond${pl ? "ent" : ""} à « ${escapeHtml(q)} » mais ${pl ? "sont masquées" : "est masquée"} par votre réglage (contenu très dur).
+          <button class="link-btn" type="button" data-protect="off">Afficher les contenus très durs</button></p>`
+      : `<p class="hidden-note">${n} autre${pl ? "s" : ""} ressource${pl ? "s" : ""} correspond${pl ? "ent" : ""} à « ${escapeHtml(q)} » mais ${pl ? "sont masquées" : "est masquée"} par ces filtres${hard ? ` (dont ${hard} au contenu très dur, masquée${hard > 1 ? "s" : ""} par votre réglage)` : ""}.
+          <button class="link-btn" type="button" data-clear="${hard ? "all-protect" : "all"}">Les afficher</button></p>`;
+    box.hidden = !n;
+    box.innerHTML = hiddenNote;
   }
 
   function clearFilter(key) {
-    if (key === "list" || key === "all") state.list = null;
-    if (key === "category" || key === "all") { state.category = "tout"; renderCategories(); }
-    if (key === "theme" || key === "all") { state.theme = ""; $("#theme-filter").value = ""; }
-    if (key === "gentle" || key === "all") { state.gentle = false; $("#gentle").checked = false; }
+    const all = key === "all" || key === "all-protect";
+    if (key === "list" || all) state.list = null;
+    if (key === "category" || all) { state.category = "tout"; renderCategories(); }
+    if (key === "theme" || all) state.theme = "";
+    if (key === "all-protect") { state.gentle = false; store.set(GENTLE_KEY, false); }
     renderList();
     // Le focus clavier ne doit pas se perdre quand le bouton cliqué disparaît
-    ($("#active-filters [data-clear]") || $("#count")).focus?.();
+    ($("#theme-row [data-clear]") || $("#theme-row .chip")).focus?.();
   }
 
   function renderFavorites() {
@@ -360,13 +407,6 @@
       .join("");
   }
 
-  function renderThemes() {
-    const themes = [...new Set(state.items.flatMap((it) => it.themes))].sort((a, b) => a.localeCompare(b, "fr"));
-    $("#theme-filter").insertAdjacentHTML(
-      "beforeend",
-      themes.map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("")
-    );
-  }
 
   function openDetail(id) {
     const it = state.items.find((x) => x.id === id);
@@ -1580,6 +1620,11 @@
     const clear = e.target.closest("[data-clear]");
     if (clear) { clearFilter(clear.dataset.clear); return; }
 
+    const protect = e.target.closest("[data-protect]");
+    if (protect) { setGentle(protect.dataset.protect === "on"); $("#protection button")?.focus(); return; }
+
+    if (e.target.closest("[data-theme-open]")) { openThemeSheet(); return; }
+
     const chip = e.target.closest("[data-cat]");
     if (chip) { state.category = chip.dataset.cat; renderCategories(); renderList(); return; }
 
@@ -1623,8 +1668,17 @@
   $("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") e.currentTarget.close(); });
 
   $("#search").addEventListener("input", (e) => { state.query = e.target.value; renderList(); });
-  $("#theme-filter").addEventListener("change", (e) => { state.theme = e.target.value; renderList(); });
-  $("#gentle").addEventListener("change", (e) => { state.gentle = e.target.checked; renderList(); });
+  $("#theme-sheet").addEventListener("click", (e) => {
+    const pick = e.target.closest("[data-theme-pick]");
+    if (pick) {
+      state.theme = pick.dataset.themePick;
+      $("#theme-sheet").close();
+      renderList();
+      $("#theme-row .chip")?.focus();
+      return;
+    }
+    if (e.target.closest("[data-theme-close]") || e.target === $("#theme-sheet")) $("#theme-sheet").close();
+  });
   $("#event-city").addEventListener("change", (e) => {
     state.eventCity = e.target.value;
     store.set(CITY_KEY, state.eventCity); // ville mémorisée sur l'appareil uniquement
@@ -1687,8 +1741,8 @@
     }
     state.items = items.sort((a, b) => a.titre.localeCompare(b.titre, "fr"));
     state.lists = lists;
+    state.gentle = store.get(GENTLE_KEY, false) === true;
     renderCategories();
-    renderThemes();
     renderLists();
     renderList();
     setupSuggestForm();
@@ -1696,7 +1750,12 @@
     if (!store.get(WELCOME_KEY, false)) {
       const w = $("#welcome");
       w.showModal();
-      $("#welcome-ok").addEventListener("click", () => { store.set(WELCOME_KEY, true); w.close(); });
+      $("#welcome-gentle").checked = state.gentle;
+      $("#welcome-ok").addEventListener("click", () => {
+        store.set(WELCOME_KEY, true);
+        if ($("#welcome-gentle").checked !== state.gentle) setGentle($("#welcome-gentle").checked);
+        w.close();
+      });
     }
   }
 
