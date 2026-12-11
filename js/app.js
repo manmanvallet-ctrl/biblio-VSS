@@ -92,7 +92,9 @@
 
   const FAV_KEY = "biblio-vss:favoris";
   const CITY_KEY = "biblio-vss:ville";
-  const WELCOME_KEY = "biblio-vss:accueil-vu";
+  // Écran de bienvenue, montré une fois par appareil. Changer le numéro de version le remontre
+  // à tout le monde, même à qui l'a déjà vu (v2, 11/12/2026 : choix du réglage de protection).
+  const WELCOME_KEY = "biblio-vss:accueil-vu-v2";
   // Réglage de protection : masquer les contenus d'intensité très forte. Mémorisé sur l'appareil.
   const GENTLE_KEY = "biblio-vss:douceur";
 
