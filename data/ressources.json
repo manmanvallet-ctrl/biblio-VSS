@@ -90,6 +90,32 @@
     "image_credit": "Open Library"
   },
   {
+    "id": "une-famille-angot",
+    "titre": "Une famille",
+    "auteur": "Christine Angot",
+    "annee": 2024,
+    "categorie": "documentaire",
+    "themes": [
+      "inceste",
+      "silence familial",
+      "témoignage"
+    ],
+    "resume": "Premier film de l'écrivaine. De passage à Strasbourg, où elle a rencontré son père à treize ans et où il a commencé à la violer, elle frappe à la porte de sa veuve et de ses enfants pour les confronter à l'inceste et au silence qui l'a entouré. Le film a reçu le prix du jury des lecteurs du Tagesspiegel à la Berlinale 2024.",
+    "presentation": {
+      "texte": "L’écrivaine Christine Angot est invitée pour des raisons professionnelles à Strasbourg, où son père a vécu jusqu’à sa mort en 1999. C’est la ville où elle l’a rencontré pour la première fois à treize ans, et où il a commencé à la violer. Sa femme et ses enfants y vivent toujours. Angot prend une caméra, et frappe aux portes de la famille...",
+      "source": "Synopsis publié sur SensCritique",
+      "url": "https://www.senscritique.com/film/une_famille/73267667"
+    },
+    "intensite": 3,
+    "senscritique": {
+      "note": 7.1,
+      "url": "https://www.senscritique.com/film/une_famille/73267667",
+      "releve": "2026-12"
+    },
+    "image": "images/une-famille-angot.jpg",
+    "image_credit": "SensCritique"
+  },
+  {
     "id": "memoire-de-fille",
     "titre": "Mémoire de fille",
     "auteur": "Annie Ernaux",
