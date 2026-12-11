@@ -92,7 +92,11 @@
 
   const FAV_KEY = "biblio-vss:favoris";
   const CITY_KEY = "biblio-vss:ville";
-  const WELCOME_KEY = "biblio-vss:accueil-vu";
+  // Écran de bienvenue, montré une fois par appareil. Changer le numéro de version le remontre
+  // à tout le monde, même à qui l'a déjà vu (v2, 11/12/2026 : choix du réglage de protection).
+  const WELCOME_KEY = "biblio-vss:accueil-vu-v2";
+  // Réglage de protection : masquer les contenus d'intensité très forte. Mémorisé sur l'appareil.
+  const GENTLE_KEY = "biblio-vss:douceur";
 
   const state = {
     items: [], lists: [], list: null, category: "tout", theme: "", query: "", gentle: false,
@@ -210,7 +214,8 @@
   }
 
   // ---------- Filtres ----------
-  const hasFilters = () => state.list || state.category !== "tout" || state.theme || state.query.trim() || state.gentle;
+  // Le réglage de protection (state.gentle) n'est pas un filtre : il est rappelé par son propre bandeau.
+  const hasFilters = () => state.list || state.category !== "tout" || state.theme || state.query.trim();
 
   function filtered() {
     const q = normalize(state.query.trim());
@@ -277,9 +282,96 @@
         <button class="btn" type="button" data-list-close aria-label="Fermer la liste">✕</button>`;
     }
     $("#count").textContent = `${items.length} ressource${items.length > 1 ? "s" : ""}`;
+    renderProtection();
+    renderThemeRow();
+    renderActiveFilters(items);
     $("#list").innerHTML = items.length
       ? items.map(cardHtml).join("")
-      : `<li class="empty">Aucun résultat. Essayez un autre mot-clé ou une autre catégorie.</li>`;
+      : `<li class="empty">${hasFilters() ? "Aucun résultat avec ces filtres." : "Aucun résultat."}</li>`;
+  }
+
+  // Bandeau du réglage de protection, toujours visible en haut de la bibliothèque :
+  // on sait à tout moment si les contenus très durs sont masqués, et on change d'avis en un geste.
+  function renderProtection() {
+    $("#protection").className = `protection${state.gentle ? " on" : ""}`;
+    $("#protection").innerHTML = state.gentle
+      ? `<span class="protection-text"><span class="protection-dot" aria-hidden="true"></span><strong>Contenus très durs masqués</strong></span>
+         <button class="link-btn" type="button" data-protect="off">Les afficher</button>`
+      : `<span class="protection-text">Tous les contenus sont affichés</span>
+         <button class="link-btn" type="button" data-protect="on">Masquer les plus durs</button>`;
+  }
+
+  function setGentle(on) {
+    state.gentle = on;
+    store.set(GENTLE_KEY, on);
+    renderList();
+  }
+
+  // Pastille « Thème » : vide, elle ouvre le choix ; remplie, elle affiche le thème choisi et une croix pour l'enlever.
+  function renderThemeRow() {
+    const theme = state.theme
+      ? `<span class="chip-group">
+          <button class="chip chip-set" type="button" data-theme-open aria-label="Thème : ${escapeHtml(state.theme)}. Changer de thème">Thème : ${escapeHtml(state.theme)}</button>
+          <button class="chip chip-set chip-x" type="button" data-clear="theme" aria-label="Retirer le thème ${escapeHtml(state.theme)}">✕</button>
+        </span>`
+      : `<button class="chip" type="button" data-theme-open aria-haspopup="dialog">Thème <span aria-hidden="true">▾</span></button>`;
+    // Les autres filtres actifs (type, liste) s'affichent à côté, remplis, avec une croix.
+    const others = [
+      state.category !== "tout" && { key: "category", label: CATEGORIES[state.category]?.label || state.category },
+      state.list && { key: "list", label: `Liste : ${state.list.titre}` },
+    ].filter(Boolean);
+    const total = others.length + (state.theme ? 1 : 0);
+    $("#theme-row").innerHTML = theme +
+      others.map((f) => `<button class="chip chip-set" type="button" data-clear="${f.key}" aria-label="Retirer le filtre ${escapeHtml(f.label)}">${escapeHtml(f.label)} <span aria-hidden="true">✕</span></button>`).join("") +
+      (total > 1 ? `<button class="link-btn" type="button" data-clear="all">Tout retirer</button>` : "");
+  }
+
+  function openThemeSheet() {
+    const counts = state.items.reduce((acc, it) => (it.themes.forEach((t) => (acc[t] = (acc[t] || 0) + 1)), acc), {});
+    const themes = Object.keys(counts).sort((a, b) => a.localeCompare(b, "fr"));
+    $("#theme-choices").innerHTML =
+      `<button class="chip${state.theme ? "" : " active"}" type="button" data-theme-pick="" aria-pressed="${!state.theme}">Tous les thèmes</button>` +
+      themes.map((t) => `<button class="chip${t === state.theme ? " active" : ""}" type="button" data-theme-pick="${escapeHtml(t)}" aria-pressed="${t === state.theme}">${escapeHtml(t)} <span class="chip-count">${counts[t]}</span></button>`).join("");
+    $("#theme-sheet").showModal();
+  }
+
+  // Alerte quand la recherche trouve des ressources cachées par les filtres ou le réglage de protection.
+  function renderActiveFilters(items) {
+    const box = $("#active-filters");
+    const q = state.query.trim();
+    const active = [
+      state.list && { key: "list", label: `Liste : ${state.list.titre}` },
+      state.category !== "tout" && { key: "category", label: CATEGORIES[state.category]?.label || state.category },
+      state.theme && { key: "theme", label: `Thème : ${state.theme}` },
+    ].filter(Boolean);
+    let hidden = [];
+    if (q && (active.length || state.gentle)) {
+      const nq = normalize(q);
+      const shown = new Set(items.map((it) => it.id));
+      hidden = state.items.filter((it) => !shown.has(it.id) &&
+        nq.split(/\s+/).every((w) => normalize([it.titre, it.auteur, it.annee, it.resume, ...it.themes].join(" ")).includes(w)));
+    }
+    const hard = state.gentle ? hidden.filter((it) => it.intensite >= 3).length : 0;
+    const onlyProtection = hidden.length && !active.length;
+    const n = hidden.length, pl = n > 1;
+    const hiddenNote = !n ? "" : onlyProtection
+      ? `<p class="hidden-note">${n} ressource${pl ? "s" : ""} correspond${pl ? "ent" : ""} à « ${escapeHtml(q)} » mais ${pl ? "sont masquées" : "est masquée"} par votre réglage (contenu très dur).
+          <button class="link-btn" type="button" data-protect="off">Afficher les contenus très durs</button></p>`
+      : `<p class="hidden-note">${n} autre${pl ? "s" : ""} ressource${pl ? "s" : ""} correspond${pl ? "ent" : ""} à « ${escapeHtml(q)} » mais ${pl ? "sont masquées" : "est masquée"} par ces filtres${hard ? ` (dont ${hard} au contenu très dur, masquée${hard > 1 ? "s" : ""} par votre réglage)` : ""}.
+          <button class="link-btn" type="button" data-clear="${hard ? "all-protect" : "all"}">Les afficher</button></p>`;
+    box.hidden = !n;
+    box.innerHTML = hiddenNote;
+  }
+
+  function clearFilter(key) {
+    const all = key === "all" || key === "all-protect";
+    if (key === "list" || all) state.list = null;
+    if (key === "category" || all) { state.category = "tout"; renderCategories(); }
+    if (key === "theme" || all) state.theme = "";
+    if (key === "all-protect") { state.gentle = false; store.set(GENTLE_KEY, false); }
+    renderList();
+    // Le focus clavier ne doit pas se perdre quand le bouton cliqué disparaît
+    ($("#theme-row [data-clear]") || $("#theme-row .chip")).focus?.();
   }
 
   function renderFavorites() {
@@ -317,13 +409,6 @@
       .join("");
   }
 
-  function renderThemes() {
-    const themes = [...new Set(state.items.flatMap((it) => it.themes))].sort((a, b) => a.localeCompare(b, "fr"));
-    $("#theme-filter").insertAdjacentHTML(
-      "beforeend",
-      themes.map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("")
-    );
-  }
 
   function openDetail(id) {
     const it = state.items.find((x) => x.id === id);
@@ -1133,6 +1218,7 @@
         if (found[k] && form[k] && !form[k].value.trim()) { form[k].value = found[k]; filled.push(LABELS[k]); }
       }
       btn.disabled = false;
+      form.checkDuplicate?.();
       const past = form.categorie.value === "evenement" && validDate(form.date.value) && form.date.value < todayIso();
       if (filled.length && past) say(`Rempli à partir du lien, mais attention : cet événement semble déjà passé (${form.date.value.split("-").reverse().join("/")}).`, "error");
       else if (filled.length) say(`Rempli à partir du lien : ${filled.join(", ")}. Vérifiez avant d'envoyer.`, "ok");
@@ -1320,6 +1406,7 @@
     syncFields();
     form.setType = (type) => { form.categorie.value = type; syncFields(); };
     setupUrlFill(form, say, syncFields);
+    setupDuplicateCheck(form);
 
     // ISBN : saisi à la main ou scanné
     const isbnInput = form.isbn;
@@ -1335,6 +1422,7 @@
       for (const [k, label] of [["titre", "titre"], ["auteur", "auteur"], ["annee", "année"]]) {
         if (b[k] && !form[k].value.trim()) { form[k].value = b[k]; filled.push(label); }
       }
+      form.checkDuplicate?.();
       say(filled.length ? `Livre trouvé : ${filled.join(", ")} rempli${filled.length > 1 ? "s" : ""}. Vérifiez avant d'envoyer.` : "Livre trouvé : les champs étaient déjà remplis.", "ok");
     }
     isbnInput.addEventListener("change", () => fillFromIsbn(isbnInput.value));
@@ -1392,6 +1480,58 @@
         say("Votre application mail va s'ouvrir avec le message prêt à envoyer.", "ok");
       } else {
         say("L'envoi des propositions n'est pas encore configuré (voir js/config.js).", "error");
+      }
+    });
+  }
+
+  // ---------- Doublons : prévenir si la proposition est déjà dans l'application ----------
+  // Clé de comparaison : minuscules, sans accents, sans ponctuation ni espaces.
+  const titleKey = (s) => normalize(s).replace(/[^a-z0-9]/g, "");
+  // « Women Talking (Ce qu'elles disent) » se compare aussi à « Women Talking » et à « Ce qu'elles disent ».
+  const titleKeys = (s) => [s, ...String(s).split(/[()\[\]:–—]/)].map(titleKey).filter((k) => k.length >= 3);
+  const urlKey = (u) => String(u || "").trim().toLowerCase().replace(/^https?:\/\/(www\.)?/, "").replace(/[?#].*$/, "").replace(/\/+$/, "");
+
+  function findDuplicate(type, titre, lien) {
+    const link = urlKey(lien);
+    const typed = titleKey(titre);
+    const sameTitle = (name) => typed.length >= 3 && titleKeys(name).some((k) => k === typed || (typed.length >= 6 && k.startsWith(typed)));
+    if (type === "association") {
+      const a = state.aide.find((x) => sameTitle(x.nom));
+      return a && { kind: "aide", name: a.nom };
+    }
+    if (type === "evenement") return null; // chaque date est un nouvel événement
+    const it = state.items.find((x) =>
+      (link && [x.lien, x.senscritique?.url].some((u) => u && urlKey(u) === link)) || sameTitle(x.titre));
+    return it && { kind: "item", id: it.id, name: it.titre };
+  }
+
+  function setupDuplicateCheck(form) {
+    const note = $("#suggest-doublon");
+    const check = () => {
+      const d = findDuplicate(form.categorie.value, form.titre.value, form.lien.value);
+      if (!d) { note.innerHTML = ""; return; }
+      note.innerHTML = d.kind === "item"
+        ? `« ${escapeHtml(d.name)} » est déjà dans la bibliothèque. <button class="link-btn" type="button" data-open-dup="${escapeHtml(d.id)}">Voir la fiche</button><small>Vous pouvez quand même envoyer la proposition pour ajouter une précision.</small>`
+        : `« ${escapeHtml(d.name)} » est déjà dans l'annuaire d'aide. <button class="link-btn" type="button" data-open-aide="${escapeHtml(d.name)}">Voir la fiche</button><small>Vous pouvez quand même envoyer la proposition pour signaler un changement.</small>`;
+    };
+    // On attend une courte pause dans la frappe pour ne pas annoncer un message à chaque lettre.
+    let timer;
+    const later = () => { clearTimeout(timer); timer = setTimeout(check, 400); };
+    form.titre.addEventListener("input", later);
+    form.lien.addEventListener("input", later);
+    form.categorie.addEventListener("change", check);
+    form.addEventListener("reset", () => { note.innerHTML = ""; });
+    form.checkDuplicate = check; // appelé après un remplissage automatique (lien, ISBN)
+    note.addEventListener("click", (e) => {
+      const item = e.target.closest("[data-open-dup]");
+      if (item) { openDetail(item.dataset.openDup); return; }
+      const aide = e.target.closest("[data-open-aide]");
+      if (aide) {
+        state.aideCat = "tout";
+        state.aideQuery = aide.dataset.openAide;
+        $("#aide-search").value = state.aideQuery;
+        renderAide();
+        showView("help");
       }
     });
   }
@@ -1479,6 +1619,14 @@
 
     if (e.target.closest("[data-list-close]")) { state.list = null; renderList(); return; }
 
+    const clear = e.target.closest("[data-clear]");
+    if (clear) { clearFilter(clear.dataset.clear); return; }
+
+    const protect = e.target.closest("[data-protect]");
+    if (protect) { setGentle(protect.dataset.protect === "on"); $("#protection button")?.focus(); return; }
+
+    if (e.target.closest("[data-theme-open]")) { openThemeSheet(); return; }
+
     const chip = e.target.closest("[data-cat]");
     if (chip) { state.category = chip.dataset.cat; renderCategories(); renderList(); return; }
 
@@ -1522,8 +1670,17 @@
   $("#detail").addEventListener("click", (e) => { if (e.target.id === "detail") e.currentTarget.close(); });
 
   $("#search").addEventListener("input", (e) => { state.query = e.target.value; renderList(); });
-  $("#theme-filter").addEventListener("change", (e) => { state.theme = e.target.value; renderList(); });
-  $("#gentle").addEventListener("change", (e) => { state.gentle = e.target.checked; renderList(); });
+  $("#theme-sheet").addEventListener("click", (e) => {
+    const pick = e.target.closest("[data-theme-pick]");
+    if (pick) {
+      state.theme = pick.dataset.themePick;
+      $("#theme-sheet").close();
+      renderList();
+      $("#theme-row .chip")?.focus();
+      return;
+    }
+    if (e.target.closest("[data-theme-close]") || e.target === $("#theme-sheet")) $("#theme-sheet").close();
+  });
   $("#event-city").addEventListener("change", (e) => {
     state.eventCity = e.target.value;
     store.set(CITY_KEY, state.eventCity); // ville mémorisée sur l'appareil uniquement
@@ -1586,8 +1743,8 @@
     }
     state.items = items.sort((a, b) => a.titre.localeCompare(b.titre, "fr"));
     state.lists = lists;
+    state.gentle = store.get(GENTLE_KEY, false) === true;
     renderCategories();
-    renderThemes();
     renderLists();
     renderList();
     setupSuggestForm();
@@ -1595,7 +1752,12 @@
     if (!store.get(WELCOME_KEY, false)) {
       const w = $("#welcome");
       w.showModal();
-      $("#welcome-ok").addEventListener("click", () => { store.set(WELCOME_KEY, true); w.close(); });
+      $("#welcome-gentle").checked = state.gentle;
+      $("#welcome-ok").addEventListener("click", () => {
+        store.set(WELCOME_KEY, true);
+        if ($("#welcome-gentle").checked !== state.gentle) setGentle($("#welcome-gentle").checked);
+        w.close();
+      });
     }
   }
 

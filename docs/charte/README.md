@@ -93,3 +93,9 @@ La charte ci-dessus est pensée pour Instagram (visuels de 1080 px). Dans l'appl
 - 24/11/2026 : pastille à barres, pour que le niveau se lise sans la couleur.
 - 24/11/2026 : navigation selon l'écran. Téléphone et tablette en portrait : onglets en bas, à portée de pouce. À partir de 960 px de large (ordinateur, tablette en paysage) : onglets dans la barre du haut, entre le nom et la Sortie rapide, onglet actif souligné d'un trait violet.
 - 27/11/2026 : mode clair par défaut. Le fond papier est le cœur de l'identité ; le mode sombre reste proposé par le bouton lune, sans suivre automatiquement le réglage du téléphone.
+- 11/12/2026 : filtres de la bibliothèque (direction « B avec les pastilles de C », choisie sur maquettes). Un test à deux personnes a montré qu'on ne voyait pas quels filtres étaient actifs : une ressource masquée par « Contenus moins durs » semblait absente. Désormais :
+  - **réglage de protection** : « Contenus moins durs » n'est plus une case parmi les filtres mais un réglage mémorisé sur l'appareil, proposé dans l'écran de bienvenue et rappelé en permanence par un bandeau en haut de la bibliothèque (`vert-eau-clair` avec un point `vert-eau` quand il est actif, neutre sinon) ;
+  - **pastilles remplies** : un filtre actif (type, thème, liste) se remplit en `lavande` avec un contour `violet`, affiche son choix (« Thème : inceste ») et se retire d'une croix ; « Tout retirer » dès qu'il y en a deux ;
+  - le menu déroulant des thèmes est remplacé par une pastille « Thème » qui ouvre un panneau de pastilles, avec le nombre de ressources par thème ;
+  - quand une recherche trouve des ressources masquées par les filtres ou le réglage, un encadré le dit et propose de les afficher.
+  Sources : Baymard Institute (afficher les filtres appliqués dans un résumé), réglage de sensibilité d'Instagram (la protection comme préférence et non comme filtre).
