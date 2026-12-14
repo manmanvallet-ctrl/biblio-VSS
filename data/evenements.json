@@ -1,100 +1,5 @@
 [
   {
-    "id": "enparler-bordeaux-2026-12-08",
-    "titre": "Rendez-vous En Parler – victimes de violences sexuelles",
-    "type": "Groupe de parole",
-    "date": "2026-12-08",
-    "ville": "Bordeaux",
-    "lieu": "Lieu communiqué à l'inscription",
-    "organisateur": "En Parler",
-    "description": "Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à bordeaux@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
-    "lien": "https://www.associationenparler.com/les-rendez-vous",
-    "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
-  },
-  {
-    "id": "enparler-enligne-2026-12-08",
-    "titre": "Rendez-vous En Parler – victimes de violences sexuelles",
-    "type": "Groupe de parole",
-    "date": "2026-12-08",
-    "ville": "En ligne",
-    "lieu": "Visioconférence",
-    "organisateur": "En Parler",
-    "description": "Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à visio@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
-    "lien": "https://www.associationenparler.com/les-rendez-vous",
-    "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
-  },
-  {
-    "id": "enparler-paris-2026-12-08-femmes",
-    "titre": "Rendez-vous En Parler – victimes de violences sexuelles",
-    "type": "Groupe de parole",
-    "date": "2026-12-08",
-    "ville": "Paris",
-    "lieu": "Lieu communiqué à l'inscription",
-    "organisateur": "En Parler",
-    "description": "Réservé aux femmes. Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à paris@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
-    "lien": "https://www.associationenparler.com/les-rendez-vous",
-    "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
-  },
-  {
-    "id": "caiip-349-2026-12-12",
-    "titre": "Groupe de parole – victimes d'inceste et de pédocriminalité",
-    "type": "Groupe de parole",
-    "date": "2026-12-12",
-    "heure": "09:45",
-    "ville": "Lyon",
-    "lieu": "Salle Vendôme (Lyon)",
-    "organisateur": "CAIIP",
-    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil (cauchemars, insomnies, apnée du sommeil, hypersomnie) ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne.",
-    "gratuit": true,
-    "lien": "https://caiip.group/groupes-de-parole/",
-    "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
-  },
-  {
-    "id": "caiip-324-2026-12-12",
-    "titre": "Groupe de parole – victimes d'inceste et de pédocriminalité",
-    "type": "Groupe de parole",
-    "date": "2026-12-12",
-    "heure": "14:15",
-    "ville": "Paris",
-    "lieu": "Hôpital Tenon (Paris)",
-    "organisateur": "CAIIP",
-    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne. Complet lors du relevé du 7 décembre 2026 : des places peuvent se libérer.",
-    "gratuit": true,
-    "lien": "https://caiip.group/groupes-de-parole/",
-    "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
-  },
-  {
-    "id": "enparler-bordeaux-2026-12-12",
-    "titre": "Rendez-vous En Parler – victimes de violences sexuelles",
-    "type": "Groupe de parole",
-    "date": "2026-12-12",
-    "ville": "Bordeaux",
-    "lieu": "Lieu communiqué à l'inscription",
-    "organisateur": "En Parler",
-    "description": "Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à bordeaux@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
-    "lien": "https://www.associationenparler.com/les-rendez-vous",
-    "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
-  },
-  {
-    "id": "enparler-lyon-2026-12-12",
-    "titre": "Rendez-vous En Parler – victimes de violences sexuelles",
-    "type": "Groupe de parole",
-    "date": "2026-12-12",
-    "ville": "Lyon",
-    "lieu": "Lieu communiqué à l'inscription",
-    "organisateur": "En Parler",
-    "description": "Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à lyon@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
-    "lien": "https://www.associationenparler.com/les-rendez-vous",
-    "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
-  },
-  {
     "id": "caiip-341-2026-12-15",
     "titre": "Groupe de parole – victimes d'inceste et de pédocriminalité",
     "type": "Groupe de parole",
@@ -107,7 +12,7 @@
     "gratuit": true,
     "lien": "https://caiip.group/groupes-de-parole/",
     "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "enparler-lille-2026-12-15-femmes",
@@ -120,7 +25,7 @@
     "description": "Réservé aux femmes. Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à lille@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
     "lien": "https://www.associationenparler.com/les-rendez-vous",
     "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "enparler-rouen-2026-12-16",
@@ -133,7 +38,7 @@
     "description": "Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à rouen@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
     "lien": "https://www.associationenparler.com/les-rendez-vous",
     "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "pas-de-secret-2026-12-17",
@@ -148,7 +53,7 @@
     "gratuit": true,
     "lien": "https://www.pas-de-secret.fr/agenda/groupe-de-parole-pour-victimes-dinceste-adulte-decembre/",
     "source": "https://www.pas-de-secret.fr/agenda/groupe-de-parole-pour-victimes-dinceste-adulte-decembre/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "caiip-352-2026-12-17",
@@ -159,11 +64,11 @@
     "ville": "En ligne",
     "lieu": "Visioconférence",
     "organisateur": "CAIIP",
-    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil (cauchemars, insomnies, apnée du sommeil, hypersomnie) ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne. Les inscriptions ferment le jour même à 12 h. Complet lors du relevé du 7 décembre 2026 : des places peuvent se libérer.",
+    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil (cauchemars, insomnies, apnée du sommeil, hypersomnie) ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne. Les inscriptions ferment le jour même à 12 h.",
     "gratuit": true,
     "lien": "https://caiip.group/groupes-de-parole/",
     "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "caiip-353-2026-12-17",
@@ -174,11 +79,11 @@
     "ville": "En ligne",
     "lieu": "Visioconférence",
     "organisateur": "CAIIP",
-    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil (cauchemars, insomnies, apnée du sommeil, hypersomnie) ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne. Les inscriptions ferment le jour même à 12 h. Complet lors du relevé du 7 décembre 2026 : des places peuvent se libérer.",
+    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil (cauchemars, insomnies, apnée du sommeil, hypersomnie) ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne. Les inscriptions ferment le jour même à 12 h. Complet lors du relevé du 14 décembre 2026 : des places peuvent se libérer.",
     "gratuit": true,
     "lien": "https://caiip.group/groupes-de-parole/",
     "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "caiip-356-2026-12-18",
@@ -193,7 +98,7 @@
     "gratuit": true,
     "lien": "https://caiip.group/groupes-de-parole/",
     "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "caiip-345-2026-12-19",
@@ -208,7 +113,7 @@
     "gratuit": true,
     "lien": "https://caiip.group/groupes-de-parole/",
     "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "caiip-323-2026-12-19",
@@ -219,11 +124,11 @@
     "ville": "Paris",
     "lieu": "Espace Vasarely (Antony) (en visio)",
     "organisateur": "CAIIP",
-    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne. Complet lors du relevé du 7 décembre 2026 : des places peuvent se libérer.",
+    "description": "Groupe de parole du CAIIP pour les personnes majeures victimes d'inceste ou de pédocriminalité, et leurs proches. Thème du mois : « Le sommeil ». Animé par des bénévoles formé·es. Adhésion gratuite à l'association demandée, puis inscription en ligne. Complet lors du relevé du 14 décembre 2026 : des places peuvent se libérer.",
     "gratuit": true,
     "lien": "https://caiip.group/groupes-de-parole/",
     "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "enparler-grenoble-2026-12-19",
@@ -236,7 +141,7 @@
     "description": "Groupe de parole animé par des bénévoles de l'association, souvent d'anciennes victimes, pour échanger, partager son vécu, ou s'informer avant de porter plainte. Pas besoin de donner son identité. Pour s'inscrire : écrire à grenoble@enparler.org pour recevoir les invitations, puis répondre à l'invitation. L'heure est indiquée dans l'invitation.",
     "lien": "https://www.associationenparler.com/les-rendez-vous",
     "source": "https://www.associationenparler.com/les-rendez-vous",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   },
   {
     "id": "caiip-351-2026-12-20",
@@ -251,6 +156,6 @@
     "gratuit": true,
     "lien": "https://caiip.group/groupes-de-parole/",
     "source": "https://caiip.group/groupes-de-parole/",
-    "releve": "2026-12-07"
+    "releve": "2026-12-14"
   }
 ]
