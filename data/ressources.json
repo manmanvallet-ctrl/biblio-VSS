@@ -1499,5 +1499,28 @@
     "intensite": 1,
     "image": "images/livre-vermont-corps-amour.jpg",
     "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "livre-dussy-berceau",
+    "titre": "Le Berceau des dominations. Anthropologie de l'inceste",
+    "auteur": "Dorothée Dussy",
+    "isbn": "9782266318594",
+    "annee": 2013,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "recherche",
+      "silence familial",
+      "enfance"
+    ],
+    "resume": "L'anthropologue Dorothée Dussy (CNRS) restitue cinq ans d'enquête ethnographique auprès d'enfants incestés devenus adultes et de leurs familles, avec des entretiens menés en prison auprès d'hommes condamnés pour viol sur des enfants de leur famille. Elle montre que l'inceste est courant, qu'il s'inscrit souvent dans une histoire familiale et qu'il sert d'apprentissage de la domination de genre et de classe. Ouvrage de sciences sociales, publié en 2013 et réédité en poche en 2021 avec une préface de Charlotte Pudlowski : exigeant à lire, il décrit aussi des violences sexuelles sur des enfants.",
+    "presentation": {
+      "texte": "Tous les jours, près de chez vous, un bon père de famille couche avec sa petite fille de neuf ans. Ou parfois elle lui fait juste une petite fellation. Ou c'est une grande sœur avec sa petite sœur. Dans cette anthropologie de l'inceste, Dorothée Dussy se penche sur les mécanismes complexes par lesquels l'inceste est couramment pratiqué dans l'intimité des foyers français.\n\nÀ la faveur du réel, et de la banalité des abus sexuels commis sur les enfants, l'inceste se révèle structurant de l'ordre social. Il y apparaît comme un outil de formation à l'exploitation et à la domination de genre et de classe. Cinq ans d'enquête ethnographique sont restitués dans ce livre : un voyage subversif au cœur de familles que rien, ou presque, ne distingue des vôtres.\n\nPréface de Charlotte Pudlowski",
+      "source": "Présentation de l'éditeur (Pocket)",
+      "url": "https://www.librairiesindependantes.com/product/9782266318594/"
+    },
+    "intensite": 3,
+    "image": "images/livre-dussy-berceau.jpg",
+    "image_credit": "Open Library"
   }
 ]
