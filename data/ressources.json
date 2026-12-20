@@ -1633,7 +1633,9 @@
       "source": "Quatrième de couverture (La Déferlante Éditions)",
       "url": "https://www.mollat.com/livres/3409939/sarah-boucault-de-l-autre-cote-de-l-inceste-a-la-rencontre-des-enfants-agresseurs"
     },
-    "intensite": 3
+    "intensite": 3,
+    "image": "images/livre-boucault-autre-cote-inceste.jpg",
+    "image_credit": "Open Library"
   },
   {
     "id": "livre-brisard-inceste-etat",
