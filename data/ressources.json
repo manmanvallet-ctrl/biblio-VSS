@@ -1590,5 +1590,96 @@
     "intensite": 3,
     "image": "images/livre-lemire-clement.jpg",
     "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "livre-anizon-la-toile",
+    "titre": "La Toile. Enquête sur une famille rongée par l'inceste",
+    "auteur": "Emmanuelle Anizon",
+    "isbn": "9782487858800",
+    "annee": 2026,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "silence familial",
+      "enquête",
+      "journalisme"
+    ],
+    "resume": "Pendant quatre ans, la journaliste Emmanuelle Anizon a suivi Laura et ses cousins dans leur enquête sur l'inceste qui traverse leur famille depuis des générations. Le livre montre comment la loi du silence, le déni et la culpabilité permettent aux violences de se transmettre, et comment ils ont fini par les briser. Récit d'enquête qui aide à comprendre les mécanismes familiaux ; il évoque des violences sexuelles sur des enfants.",
+    "presentation": {
+      "texte": "Pendant quatre ans, la journaliste Emmanuelle Anizon a accompagné Laura et ses cousins dans leur enquête sur le mal qui ronge leur grande famille : l'inceste. Ensemble, ils ont brisé la loi du silence et lutté contre ce fléau tentaculaire qui, de génération en génération, faisait toujours plus de victimes. Ce récit nécessaire et captivant permet de comprendre les mécanismes familiaux qui détruisent tant de foyers. Un Français sur dix se dit victime d'inceste. Un livre pour enquêter sur sa propre histoire et déchirer cette maudite toile.",
+      "source": "Présentation de l'éditeur (La Tribu)",
+      "url": "https://payot.ch/p/la-toile-9782487858800"
+    },
+    "intensite": 2,
+    "image": "images/livre-anizon-la-toile.jpg",
+    "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "livre-boucault-autre-cote-inceste",
+    "titre": "De l'autre côté de l'inceste. À la rencontre des enfants agresseurs",
+    "auteur": "Sarah Boucault",
+    "isbn": "9782487162365",
+    "annee": 2026,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "entre enfants",
+      "enquête",
+      "journalisme"
+    ],
+    "resume": "La journaliste Sarah Boucault, elle-même concernée, enquête sur l'inceste commis par des enfants et des adolescents. Elle est allée à la rencontre de frères et de cousins qui ont agressé sexuellement ou violé un autre enfant de leur famille, et mêle leurs témoignages à sa propre histoire familiale et à la parole des rares professionnel·les qui les prennent en charge. Enquête utile pour comprendre un sujet longtemps minimisé, mais très dure : elle donne la parole à ceux qui ont commis les violences.",
+    "presentation": {
+      "texte": "Souvent minimisé, assimilé à du « touche-pipi », l'inceste commis par des enfants est un sujet tabou et pourtant massif. Depuis quatre ans, la journaliste Sarah Boucault, elle-même concernée, oeuvre pour sortir ces violences systémiques de l'ombre.\n\nDans l'optique de comprendre et de se réparer, elle est allée à la rencontre de ces frères et de ces cousins qui ont agressé sexuellement ou violé un autre enfant de leur famille. Sarah Boucault entremêle leurs vécus avec sa propre histoire familiale et les observations des rares professionnel·les qui les prennent en charge. Une enquête journalistique inédite et salutaire.",
+      "source": "Quatrième de couverture (La Déferlante Éditions)",
+      "url": "https://www.mollat.com/livres/3409939/sarah-boucault-de-l-autre-cote-de-l-inceste-a-la-rencontre-des-enfants-agresseurs"
+    },
+    "intensite": 3
+  },
+  {
+    "id": "livre-brisard-inceste-etat",
+    "titre": "Inceste d'État. Quand la justice livre les enfants victimes à leurs bourreaux",
+    "auteur": "Romane Brisard",
+    "isbn": "9782234098398",
+    "annee": 2025,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "justice",
+      "institutions",
+      "enquête",
+      "journalisme"
+    ],
+    "resume": "Enquête de près de cinq ans de la journaliste Romane Brisard, préfacée par Camille Kouchner : à partir d'une centaine de dossiers judiciaires et d'autant de témoignages, elle montre des enfants qui dénoncent l'inceste, dont les plaintes sont classées sans suite, et qui sont contraints de revoir leur agresseur. Des mères, qui cherchent à les protéger, finissent par fuir le pays. Un livre sur les failles de la justice et de la protection de l'enfance, qui décrit des situations de violences sexuelles sur des enfants.",
+    "presentation": {
+      "texte": "Dès 2021, alors que La Familia grande de Camille Kouchner relance le débat public autour de l’inceste, Romane Brisard remarque un décalage saisissant : la France célèbre la libération de la parole, tandis que des enfants qui dénoncent l’inceste, et dont les plaintes sont classées sans suite, sont contraints à revoir leurs agresseurs, rien n’empêchant alors que les crimes soient répétés. Frappée par cette dissonance, la journaliste analyse une centaine de dossiers judiciaires et recueille autant de témoignages de victimes et de professionnels de la protection de l’enfance. Bientôt, son investigation prend une tournure plus grave encore : les mères d’enfants victimes, ses principales sources, disparaissent. Prêtes à tout pour sauver leurs enfants de leurs bourreaux, ces femmes ont décidé de fuir leur pays, quel qu’en soit le prix.\n\nFruit de près de cinq ans d’investigation, ce livre met en lumière une violence d’État méconnue : celle qui, sous couvert de droit, criminalise les mères et trahit les enfants. Document d’utilité publique, il rend aussi hommage à ces femmes qui, refusant l’inacceptable, sont devenues à leur corps défendant des résistantes. Ces mères en cavale que Romane Brisard a retrouvées, afin de faire entendre leur parole.",
+      "source": "Présentation de l'éditeur (Stock)",
+      "url": "https://www.editions-stock.fr/livre/inceste-detat-9782234098398/"
+    },
+    "intensite": 2,
+    "image": "images/livre-brisard-inceste-etat.jpg",
+    "image_credit": "Éditions Stock"
+  },
+  {
+    "id": "revue-enfances-psy-inceste",
+    "titre": "Inceste (revue Enfances & PSY, n° 108)",
+    "auteur": "Olivia Farkas et Didier Lauru (direction), avec plusieurs autrices et auteurs",
+    "annee": 2026,
+    "categorie": "article",
+    "themes": [
+      "inceste",
+      "psychotraumatisme",
+      "soins",
+      "recherche"
+    ],
+    "resume": "Numéro de la revue de psychiatrie et de psychanalyse de l'enfance Enfances & PSY, consacré à l'inceste : sa présence dans l'histoire et dans les sociétés, ses conséquences psychiques pour les victimes, le moment de la révélation dans la famille, le rôle des institutions et les façons de soigner et de soutenir victimes et proches. Destiné d'abord aux professionnel·les, il se lit avec de la distance.",
+    "presentation": {
+      "texte": "Malgré son interdit réel et symbolique, l’inceste reste pratiqué dans le monde contemporain. Après avoir décrit sa présence ainsi que son universalité historique et anthropologique, suivra une description des conséquences traumatiques psychopathologiques s’étayant sur la clinique perçue, selon une pluridisciplinarité de champs.\n\nL’ensemble questionne les effets psychopathologiques pour les victimes, notamment le moment de la révélation, souvent qualifié d’explosion dans le cercle familial, mais également au plan intrapsychique pour le sujet.\n\nComment soutenir les victimes, ainsi que leurs familles et proches lorsque l’omerta aggrave le traumatisme chez l’enfant ? Quel rôle pour les institutions qui peuvent recueillir ces abus ? Quelles modalités thérapeutiques proposer au fil du temps pour chaque victime ?",
+      "source": "Présentation de l'éditeur (érès)",
+      "url": "https://www.editions-eres.com/ouvrage/5610/inceste"
+    },
+    "intensite": 2,
+    "lien": "https://www.editions-eres.com/ouvrage/5610/inceste",
+    "image": "images/revue-enfances-psy-inceste.jpg",
+    "image_credit": "Éditions érès"
   }
 ]
