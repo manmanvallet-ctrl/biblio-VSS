@@ -1522,5 +1522,27 @@
     "intensite": 3,
     "image": "images/livre-dussy-berceau.jpg",
     "image_credit": "Open Library"
+  },
+  {
+    "id": "livre-saadawi-ferdaous",
+    "titre": "Ferdaous, une voix en enfer",
+    "auteur": "Nawal El Saadawi",
+    "isbn": "9782721009425",
+    "annee": 1975,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "enfance",
+      "féminisme"
+    ],
+    "resume": "Roman de l'écrivaine et psychiatre égyptienne Nawal El Saadawi, inspiré de faits réels : la veille de son exécution, une femme condamnée pour meurtre raconte sa vie à la psychiatre qui est venue la voir. Inceste dans l'enfance, violences conjugales, prostitution : elle dit ce que les hommes lui ont fait subir. Publié en arabe en 1975, traduit en français en 1981 ; l'édition de poche est préfacée par Assia Djebar. Court mais dur : il évoque des violences sexuelles subies dès l'enfance.",
+    "presentation": {
+      "texte": "Dans une prison du Caire, une femme attend d'être pendue. La veille de son exécution, elle accepte enfin dans sa cellule la psychiatre désireuse de recueillir sa parole, et comprendre son crime. La détenue parle vite : elle sait son heure venue et n'a plus rien à perdre. Elle s'appelle Ferdaous, « Paradis » en arabe, et sa vie n'a été qu'un enfer. D'inceste en violences conjugales, programmée pour devenir prostituée, elle fait payer les hommes pour le mal qu'ils lui infligent. Jusqu'au jour où l'un d'eux le payera de sa vie.\n« J'ai tué en révélant la vérité, non en me servant d'un couteau. Ils n'ont pas peur du couteau, c'est la vérité qui les terrifie. Cette foi en la vérité est pour moi comme une braise, qui me donne une force terrible ; elle me pousse à ne pas craindre la mort, à ne craindre ni la vie, ni la faim, ni le froid, ni le néant. » N. E. S.",
+      "source": "Présentation de l'éditeur (Des femmes-Antoinette Fouque)",
+      "url": "https://www.librairiesindependantes.com/product/9782721009425/"
+    },
+    "intensite": 3,
+    "image": "images/livre-saadawi-ferdaous.jpg",
+    "image_credit": "Librairies indépendantes"
   }
 ]
