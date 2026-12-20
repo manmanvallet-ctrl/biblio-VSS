@@ -1544,5 +1544,51 @@
     "intensite": 3,
     "image": "images/livre-saadawi-ferdaous.jpg",
     "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "livre-godard-nous-aussi",
+    "titre": "Nous aussi",
+    "auteur": "Anne Godard",
+    "isbn": "9782330225575",
+    "annee": 2026,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "entre enfants",
+      "silence familial",
+      "enfance"
+    ],
+    "resume": "Roman sur une grande famille bourgeoise parisienne, raconté par un « on » collectif : celui des enfants, des frères et sœurs et des cousins, qui partagent tout et ne se distinguent pas du « grand corps familial ». Quand la façade se fissure, la famille cherche à étouffer ce qui est arrivé ; la presse et les libraires y lisent le récit de violences sexuelles entre enfants, longtemps tues. Prix Décembre 2026. Le livre procède par allusions, mais le sujet est dur.",
+    "presentation": {
+      "texte": "On fait partie d'une grande famille. On sait qu'on est privilégiés. On vit ensemble, dans notre immeuble au centre de Paris, on se retrouve l'été dans notre maison à la montagne. On trouve que c'est normal. C'est chez nous, c'est à nous, c'est pour nous. On se ressemble, on se compare, on se confronte, on ne se quitte pas, on se confond, on s'appartient. On ne sait pas comment dire je, on n'en a pas besoin, puisqu'on est nous. Nous les enfants, les frères et soeurs, les cousins, les cousines, on partage tout, nos écoles, nos chambres, nos habits, nos repas, nos jeux, nos bains, nos lits. On est les membres indissociables du grand corps familial. On n'a jamais vécu dehors. On ne sait pas ce que c'est. On n'en est pas capables. On n'en a même pas envie. Et tout aurait dû continuer ainsi, dans un même immuable recommencement. Le jour où la façade s'est fissurée, on n'a pas compris. Ça n'aurait pas dû se produire, pas dans notre famille. Ce n'était pas possible que ça nous arrive, à nous aussi.",
+      "source": "Présentation de l'éditeur (Actes Sud)",
+      "url": "https://www.librairiesindependantes.com/product/9782330225575/"
+    },
+    "intensite": 2,
+    "image": "images/livre-godard-nous-aussi.jpg",
+    "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "livre-lemire-clement",
+    "titre": "Clément",
+    "auteur": "Romain Lemire",
+    "isbn": "9782749185705",
+    "annee": 2026,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "silence familial",
+      "reconstruction",
+      "enfance"
+    ],
+    "resume": "Autofiction de Romain Lemire : le récit de l'enfance de Clément, dans les années 1980, au sein d'une famille aimante et cultivée, puis de l'inceste commis par son père et du silence qui l'entoure. L'auteur suit la solitude, le doute et l'errance qui en découlent, jusqu'à la possibilité de la joie. Premier roman, Goncourt du premier roman 2026. Livre franc et sensible, mais il parle de violences sexuelles subies dans l'enfance.",
+    "presentation": {
+      "texte": "\" Papa m'a convoqué dans son bureau, il m'a dit que la situation était difficile pour tout le monde, qu'il nous aimait et qu'il pensait que je ne voulais pas qu'il se retrouve seul, éloigné des siens. Il m'a demandé ce que j'en pensais, je lui ai dit que je ne savais pas. C'est vrai, je ne sais pas. Les questions que je me pose concernent moins ce qui pourrait se passer demain que ce qui a déjà eu lieu. \"\n\nC'est l'histoire d'une enfance heureuse, celle de Clément.\n\nC'est le portrait de sa famille, aimante et cultivée, entre un père professeur de lettres et une mère éditrice, où tout semble aller pour le mieux.\n\nC'est la chronique vivante et colorée de ses amitiés, de ses amours, de ses désirs et de ses rêves.\n\nC'est la France des années quatre-vingt.\n\nMais c'est aussi le récit d'un crime ordinaire et d'un silence assourdissant.\n\nDe cette déchirure naît un sentiment de solitude au milieu des autres, de doute, d'errance, qui modifie sa perception du monde et son rapport à la vie.\n\nPorté par une écriture impressionnante de justesse et de franchise qui évolue au fil des âges du narrateur, Clément entraîne, surprend, bouleverse et, finalement, illumine. Car en dépit du drame, envers et contre tout, il affirme la possibilité de la joie.\n\nÀ propos du livre Clément de Romain Lemire :\n\n\" Ce récit poignant transforme la douleur en un souffle de vie. Une lecture essentielle qui offre une consolation et une douceur bouleversantes. Un livre important. \" François Morel, France Inter\n\n\" Une écriture impressionnante de justesse et de franchise. Le livre Clément de Romain Lemire est un journal où on grandit avec lui. \" Laurence Théault, RFI\n\n\" un bouleversant récit d'autofiction \" Solène Cordier, Le Monde\n\n\" absolument bouleversant et lumineux \" Daphné Burki, \" Nouvelles têtes \" France Inter\n\n\" une puissance littéraire \" Libération, Julie Brafman\n\n\" Une autofiction poignante. Le jeune auteur quinquagénaire a choisi une langue vivante pour porter un témoignage d'une rare puissance. Clément, un cri et une libération. \" France Info, Mohamed Berkani\n\n\" un puissant récit \" Télérama, François Rousseaux\n\n\" Une autofiction d'une sensibilité et d'une franchise rares \" Biba, Virginie Incerto\n\n\" Formidable. Sidérant. \" Le Magazine de la santé\n\nClément est lauréat du prix Goncourt du premier roman.",
+      "source": "Présentation de l'éditeur (Cherche Midi)",
+      "url": "https://www.librairiesindependantes.com/product/9782749185705/"
+    },
+    "intensite": 3,
+    "image": "images/livre-lemire-clement.jpg",
+    "image_credit": "Librairies indépendantes"
   }
 ]
