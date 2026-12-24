@@ -1778,5 +1778,18 @@
     "resume": "Page de référence de l'association Mémoire Traumatique et Victimologie, rédigée en 2008 d'après les travaux de la psychiatre Muriel Salmona. Elle définit la mémoire traumatique (souvenirs qui reviennent de façon intrusive, comme si les violences se rejouaient), explique comment le cerveau « disjoncte » face à des violences extrêmes, pourquoi apparaissent des conduites d'évitement et des conduites dissociantes, et comment la prise en charge permet de la « désamorcer ». Texte technique qui cite des conduites à risque, des auto-mutilations et des tentatives de suicide.",
     "intensite": 2,
     "lien": "https://www.memoiretraumatique.org/psychotraumatismes/memoire-traumatique.html"
+  },
+  {
+    "id": "conf-lempert-peau-d-ane",
+    "titre": "Peau d'âne ou la menace de l'inceste",
+    "auteur": "Bernard Lempert",
+    "categorie": "documentaire",
+    "themes": [
+      "inceste",
+      "enfance"
+    ],
+    "resume": "Conférence audio du psychanalyste Bernard Lempert, l'une des quatorze de la série mise en ligne par l'association Être et devenir. Elle lit le conte de Peau d'Âne à travers la menace de l'inceste. Je n'ai pas pu vérifier sa durée ni sa date d'enregistrement. Le lien indiqué dans le livre de Lempert (YouTube) ne fonctionne plus : l'écoute se fait sur le site de l'association.",
+    "intensite": 2,
+    "lien": "https://etreetdevenir.jimdofree.com/conf%C3%A9rences/conf%C3%A9rence-audio-de-bernard-lempert/"
   }
 ]
