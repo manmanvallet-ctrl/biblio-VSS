@@ -1683,5 +1683,86 @@
     "lien": "https://www.editions-eres.com/ouvrage/5610/inceste",
     "image": "images/revue-enfances-psy-inceste.jpg",
     "image_credit": "Éditions érès"
+  },
+  {
+    "id": "livre-culture-inceste",
+    "titre": "La Culture de l'inceste",
+    "auteur": "Collectif dirigé par Iris Brey et Juliet Drouar (avec Wendy Delorme, Dorothée Dussy, Sokhna Fall, Ovidie, Tal Piterbraut-Merx)",
+    "isbn": "9782757898833",
+    "annee": 2022,
+    "categorie": "livre",
+    "themes": [
+      "inceste",
+      "culture du viol",
+      "féminisme",
+      "essai"
+    ],
+    "resume": "Ouvrage collectif à sept voix, publié au Seuil en 2022 et repris en poche (Points) en 2024. À partir de la formule « culture du viol », il propose de penser l'inceste comme un fait de société et non comme des cas individuels : une personne sur dix en est victime en France, parce que l'inceste s'inscrit dans des normes sociales et artistiques qui le tolèrent. Les textes mêlent récit intime et analyse politique ; certains passages évoquent des violences sexuelles subies dans l'enfance.",
+    "presentation": {
+      "texte": "Comprendre l’inceste par les mécanismes de domination qui régissent toutes nos normes culturelles. Un éclairage essentiel !\n\nInspirée de la formule « culture du viol », la « culture de l’inceste » invite à penser ce tragique phénomène en termes culturels et non plus, comme on le fait toujours, individuels. Car si les chiffres sont si élevés (une personne sur dix en France), c’est parce que l’inceste est une pratique inscrite dans nos normes sociétales et artistiques, qui le tolèrent voire l’encouragent. Ce livre se concentre alors sur le cœur du sujet : Quels sont les ressorts sociaux de l’inceste ? Un ouvrage urgent, vibrant, conçu à sept voix pour amorcer une réponse politisée et collective.\n\n« Sept auteurs et autrices pensent l’inceste non plus comme la rare et monstrueuse manifestation d’une déviance individuelle, mais bel et bien comme un symptôme social. » Le Monde\n\n« Un ouvrage collectif intime et politique, pensé pour dire les diverses manières de lutter contre ce fléau qui touche une personne sur dix. » Terra femina\n\nAutrice, journaliste, réalisatrice, Iris Brey est spécialiste de la question du genre et de ses représentations. Elle est l’autrice de Sex and the series et Le Regard féminin (prix Causette de l’essai féministe).\n\nJuliet Drouar est chercheur sur la domination de genre et d’âge. Il a publié Sortir de l'hétérosexualité (Binge audio, 2021).",
+      "source": "Présentation de l'éditeur (Points)",
+      "url": "https://www.librairiesindependantes.com/product/9782757898833/"
+    },
+    "intensite": 2,
+    "image": "images/livre-culture-inceste.jpg",
+    "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "livre-cecileb-petit-velo-blanc",
+    "titre": "Le Petit Vélo blanc",
+    "auteur": "Cécile B.",
+    "isbn": "9782702155745",
+    "annee": 2015,
+    "categorie": "livre",
+    "themes": [
+      "viol",
+      "enfance",
+      "mémoire traumatique",
+      "justice",
+      "témoignage"
+    ],
+    "resume": "Témoignage de Cécile B., violée à 5 ans, pendant l'été 1977, par un cousin éloigné. Elle a enfoui ces viols pendant trente-deux ans (amnésie post-traumatique) avant que les souvenirs ne reviennent. Elle raconte la honte, la colère, les soins, puis son combat judiciaire jusqu'à la Cour de cassation alors que les faits étaient prescrits, et sa reconstruction. Livre dur : il décrit des viols commis sur une enfant.",
+    "presentation": {
+      "texte": "En juillet 1977, Cécile B. avait 5 ans. Elle passait des vacances sans ses parents, chez une grand-tante. Cet été-là, elle a été violée plusieurs fois par un cousin éloigné, un père de famille qui prétendait lui apprendre à faire du vélo. Personne ne l’a su à l’époque. Personne n’a décrypté les dessins que Cécile a faits à l’école quelques mois plus tard, des dessins qui criaient pourtant « o scour »… Pour survivre au traumatisme, Cécile a enfoui ces viols dans son inconscient, jusqu’à ce qu’ils ressurgissent trente-deux ans plus tard. Cet « oubli » a un nom : l’amnésie posttraumatique, et il touche de nombreux enfants victimes de viol.\nQuand ses souvenirs ont refait surface, Cécile a vécu dans la honte, la colère, le désir de mourir. Elle a soudain compris ses problèmes à l’adolescence, sa peur des hommes, son incapacité à construire sa vie de femme. Car le viol dévaste tout, durablement. Pendant trois ans, elle a mis sa vie entre parenthèses : pour se soigner, et pour tenter de faire juger son agresseur, sachant pourtant que, dans son cas, les faits étaient prescrits.\nElle est allée jusqu’à la Cour de cassation, elle n’a pas gagné mais a été entendue. Rejointe par des associations de victimes, elle a réussi, en médiatisant son affaire, à mobiliser l’opinion, les politiques et le législateur. Grâce à cela, le délai de prescription pour les crimes sexuels commis sur mineurs pourrait être allongé. Mais le combat n’est pas terminé…\nCe livre est le récit d’un chemin douloureux mais aussi d’une victoire sur la vie. Car au terme de son parcours, Cécile B. s’est reconstruite.",
+      "source": "Présentation de l'éditeur (Calmann-Lévy)",
+      "url": "https://www.librairiesindependantes.com/product/9782702155745/"
+    },
+    "intensite": 3
+  },
+  {
+    "id": "livre-lempert-maison-ogre",
+    "titre": "Dans la maison de l'ogre. Quand la famille maltraite ses enfants",
+    "auteur": "Bernard Lempert",
+    "isbn": "9782021346787",
+    "annee": 2017,
+    "categorie": "livre",
+    "themes": [
+      "enfance",
+      "silence familial",
+      "essai"
+    ],
+    "resume": "Essai du psychanalyste Bernard Lempert, préfacé par Pierre Sabourin, sur la maltraitance familiale. À partir des contes (Peau d'Âne, le Petit Poucet) et de l'anthropologie, il décrit comment un enfant maltraité, rendu coupable d'une faute imaginaire, devient le serviteur de ses parents, y compris sexuellement, et finit par intérioriser cette culpabilité. Livre dense, écrit pour défaire ce mécanisme de violence.",
+    "presentation": {
+      "texte": "Pourquoi certaines familles se transforment-elles en « maisons d’ogre » ? Comment comprendre la maltraitance systématique à l’égard d’un enfant ?\n\nEngagé auprès d’enfants victimes de violences familiales à une époque où le mot même de maltraitance n’était pas reconnu dans le champ de la psychopathologie et où sa réalité était niée, le psychanalyste Bernard Lempert a contribué de façon considérable à la reconnaissance de la malfaisance de certains parents, contre le secret qui l’entourait et loin des mythes familialistes. Dans ce livre, il analyse avec une intelligence et une justesse remarquables la boucle où l’enfant victime, autre figure du bouc émissaire, est pris d’emblée : coupable dès sa naissance d’une faute imaginaire connue de ses seuls parents, il n’a d’autre issue que de payer pour elle, devenant leur serviteur (économique, psychologique ou sexuel), et intériorisant sa culpabilité insolvable jusqu’à adhérer au système de domination qui le maltraite, voire à le justifier en recourant à son tour à la violence – la boucle est bouclée.\n\nMené à partir d’une lecture profonde et subtile de la dramaturgie des contes, nourri d’anthropologie, ce livre intense est d’autant plus frappant qu’il est écrit avec la volonté de défaire le mécanisme de la violence, et d’avancer des contre-propositions libératrices pour tous les Peau d’Âne et Petit Poucet.\n\nBernard Lempert : Philosophe et psychanalyste, il a notamment publié, au Seuil : Le tueur sur un canapé jaune (2008) ; Critique de la pensée sacrificielle (2000) ; Désamour (1994).\n\nPréface de Pierre Sabourin",
+      "source": "Présentation de l'éditeur (Seuil)",
+      "url": "https://www.librairiesindependantes.com/product/9782021346787/"
+    },
+    "intensite": 2,
+    "image": "images/livre-lempert-maison-ogre.jpg",
+    "image_credit": "Librairies indépendantes"
+  },
+  {
+    "id": "art-face-inceste-chiffre",
+    "titre": "Le nouveau chiffre de l'inceste en France",
+    "auteur": "Face à l'inceste (sondage Ipsos, novembre 2020)",
+    "annee": 2020,
+    "categorie": "article",
+    "themes": [
+      "inceste",
+      "recherche"
+    ],
+    "resume": "Résultats du sondage Ipsos de novembre 2020 commandé par l'association Face à l'inceste : 10 % des Français déclarent avoir été victimes d'inceste, soit 6,7 millions de personnes (78 % de femmes et 22 % d'hommes), et 32 % disent connaître au moins une victime dans leur entourage. Le dossier compare avec les sondages de 2009 (2 millions) et de 2015 (4 millions).",
+    "intensite": 1,
+    "lien": "https://facealinceste.fr/blog/enquete/le-nouveau-chiffre-de-l-inceste-en-france"
   }
 ]
