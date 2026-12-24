@@ -758,9 +758,10 @@
       "inceste",
       "incestuel",
       "psychotraumatisme",
-      "trauma complexe"
+      "trauma complexe",
+      "proches"
     ],
-    "resume": "Dossier sur l'inceste : ce qu'il recouvre (y compris le climat incestuel et la famille élargie), le stress post-traumatique et le trauma complexe, pourquoi on parle souvent tard, et comment se rétablir.",
+    "resume": "Dossier de référence, long et complet, sur l'inceste : ce qu'il recouvre (y compris le climat incestuel et la famille élargie), le stress post-traumatique et le trauma complexe, pourquoi on parle souvent tard, et comment se rétablir. Sa partie « Protéger et soutenir » s'adresse aux proches : veiller à la sécurité de la personne, l'aider par des gestes concrets, ne jamais la forcer à porter plainte, et préserver son propre équilibre.",
     "intensite": 2,
     "lien": "https://cn2r.fr/inceste-et-psychotraumatisme/"
   },
@@ -1340,21 +1341,6 @@
     "image": "images/livre-serero-nos-survivantes.jpg",
     "image_credit": "Éditions Leduc",
     "intensite": 1
-  },
-  {
-    "id": "dossier-cn2r-inceste",
-    "titre": "Inceste et psychotraumatisme",
-    "auteur": "Cn2r (Centre national de ressources et de résilience)",
-    "annee": 2025,
-    "categorie": "article",
-    "themes": [
-      "proches",
-      "inceste",
-      "psychotraumatisme"
-    ],
-    "resume": "Dossier de référence, long et complet, sur l'inceste et ses effets. Sa partie « Protéger et soutenir » s'adresse aux proches : veiller à la sécurité de la personne, l'aider par des gestes concrets, ne jamais la forcer à porter plainte, et préserver son propre équilibre.",
-    "intensite": 2,
-    "lien": "https://cn2r.fr/inceste-et-psychotraumatisme/"
   },
   {
     "id": "guide-canada-conjoints",
