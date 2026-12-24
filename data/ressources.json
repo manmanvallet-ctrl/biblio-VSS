@@ -1727,7 +1727,9 @@
       "source": "Présentation de l'éditeur (Calmann-Lévy)",
       "url": "https://www.librairiesindependantes.com/product/9782702155745/"
     },
-    "intensite": 3
+    "intensite": 3,
+    "image": "images/livre-cecileb-petit-velo-blanc.jpg",
+    "image_credit": "Librairies indépendantes"
   },
   {
     "id": "livre-lempert-maison-ogre",
@@ -1788,9 +1790,10 @@
       "inceste",
       "enfance"
     ],
-    "resume": "Conférence audio du psychanalyste Bernard Lempert, l'une des quatorze de la série mise en ligne par l'association Être et devenir. Elle lit le conte de Peau d'Âne à travers la menace de l'inceste. Je n'ai pas pu vérifier sa durée ni sa date d'enregistrement. Le lien indiqué dans le livre de Lempert (YouTube) ne fonctionne plus : l'écoute se fait sur le site de l'association.",
+    "resume": "Conférence du psychanalyste Bernard Lempert, enregistrée en vidéo (2 h 42) et mise en ligne en juin 2020 sur la chaîne YouTube « L'oiseau m'a dit ». Elle lit le conte de Peau d'Âne à travers la menace de l'inceste. La chaîne n'est pas celle de l'auteur ; la date indiquée est celle de la mise en ligne, pas de l'enregistrement. Le même enregistrement, en audio, est aussi sur le site de l'association Être et devenir.",
     "intensite": 2,
-    "lien": "https://etreetdevenir.jimdofree.com/conf%C3%A9rences/conf%C3%A9rence-audio-de-bernard-lempert/"
+    "lien": "https://www.youtube.com/watch?v=cjKbJZhz09E",
+    "annee": 2020
   },
   {
     "id": "kirikou-sorciere",
