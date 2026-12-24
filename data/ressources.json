@@ -1727,7 +1727,9 @@
       "source": "Présentation de l'éditeur (Calmann-Lévy)",
       "url": "https://www.librairiesindependantes.com/product/9782702155745/"
     },
-    "intensite": 3
+    "intensite": 3,
+    "image": "images/livre-cecileb-petit-velo-blanc.jpg",
+    "image_credit": "Librairies indépendantes"
   },
   {
     "id": "livre-lempert-maison-ogre",
@@ -1788,8 +1790,35 @@
       "inceste",
       "enfance"
     ],
-    "resume": "Conférence audio du psychanalyste Bernard Lempert, l'une des quatorze de la série mise en ligne par l'association Être et devenir. Elle lit le conte de Peau d'Âne à travers la menace de l'inceste. Je n'ai pas pu vérifier sa durée ni sa date d'enregistrement. Le lien indiqué dans le livre de Lempert (YouTube) ne fonctionne plus : l'écoute se fait sur le site de l'association.",
+    "resume": "Conférence du psychanalyste Bernard Lempert, enregistrée en vidéo (2 h 42) et mise en ligne en juin 2020 sur la chaîne YouTube « L'oiseau m'a dit ». Elle lit le conte de Peau d'Âne à travers la menace de l'inceste. La chaîne n'est pas celle de l'auteur ; la date indiquée est celle de la mise en ligne, pas de l'enregistrement. Le même enregistrement, en audio, est aussi sur le site de l'association Être et devenir.",
     "intensite": 2,
-    "lien": "https://etreetdevenir.jimdofree.com/conf%C3%A9rences/conf%C3%A9rence-audio-de-bernard-lempert/"
+    "lien": "https://www.youtube.com/watch?v=cjKbJZhz09E",
+    "annee": 2020
+  },
+  {
+    "id": "kirikou-sorciere",
+    "titre": "Kirikou et la Sorcière",
+    "auteur": "Michel Ocelot",
+    "annee": 1998,
+    "categorie": "film",
+    "themes": [
+      "viol",
+      "honte",
+      "enfance"
+    ],
+    "resume": "Film d'animation tout public de Michel Ocelot, tiré d'un conte d'Afrique de l'Ouest. Le film ne montre aucune violence sexuelle : c'est une lecture que beaucoup de commentateurs en font. La sorcière Karaba souffre d'une épine plantée dans le dos par des hommes, et des analystes y voient l'allégorie d'un viol collectif et de ses séquelles (honte, isolement, colère). Kirikou cherche l'origine de sa méchanceté et retire l'épine : il répare au lieu de se venger.",
+    "presentation": {
+      "texte": "Le minuscule Kirikou naît dans un village d’Afrique sur lequel la sorcière Karaba, entourée de ses redoutables fétiches, a jeté un terrible sort : la source est asséchée et les hommes disparaissent mystérieusement. Kirikou, sitôt sorti du ventre de sa mère, veut délivrer le village de l’emprise maléfique de Karaba et découvrir le secret de sa méchanceté.",
+      "source": "Synopsis publié sur SensCritique",
+      "url": "https://www.senscritique.com/film/kirikou_et_la_sorciere/397901"
+    },
+    "intensite": 1,
+    "senscritique": {
+      "note": 7.1,
+      "url": "https://www.senscritique.com/film/kirikou_et_la_sorciere/397901",
+      "releve": "2026-12"
+    },
+    "image": "images/kirikou-sorciere.jpg",
+    "image_credit": "SensCritique"
   }
 ]
