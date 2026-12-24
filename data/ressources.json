@@ -758,9 +758,10 @@
       "inceste",
       "incestuel",
       "psychotraumatisme",
-      "trauma complexe"
+      "trauma complexe",
+      "proches"
     ],
-    "resume": "Dossier sur l'inceste : ce qu'il recouvre (y compris le climat incestuel et la famille élargie), le stress post-traumatique et le trauma complexe, pourquoi on parle souvent tard, et comment se rétablir.",
+    "resume": "Dossier de référence, long et complet, sur l'inceste : ce qu'il recouvre (y compris le climat incestuel et la famille élargie), le stress post-traumatique et le trauma complexe, pourquoi on parle souvent tard, et comment se rétablir. Sa partie « Protéger et soutenir » s'adresse aux proches : veiller à la sécurité de la personne, l'aider par des gestes concrets, ne jamais la forcer à porter plainte, et préserver son propre équilibre.",
     "intensite": 2,
     "lien": "https://cn2r.fr/inceste-et-psychotraumatisme/"
   },
@@ -1342,21 +1343,6 @@
     "intensite": 1
   },
   {
-    "id": "dossier-cn2r-inceste",
-    "titre": "Inceste et psychotraumatisme",
-    "auteur": "Cn2r (Centre national de ressources et de résilience)",
-    "annee": 2025,
-    "categorie": "article",
-    "themes": [
-      "proches",
-      "inceste",
-      "psychotraumatisme"
-    ],
-    "resume": "Dossier de référence, long et complet, sur l'inceste et ses effets. Sa partie « Protéger et soutenir » s'adresse aux proches : veiller à la sécurité de la personne, l'aider par des gestes concrets, ne jamais la forcer à porter plainte, et préserver son propre équilibre.",
-    "intensite": 2,
-    "lien": "https://cn2r.fr/inceste-et-psychotraumatisme/"
-  },
-  {
     "id": "guide-canada-conjoints",
     "titre": "Lorsque notre conjoint ou conjointe a été victime de violence sexuelle durant l'enfance",
     "auteur": "Agence de la santé publique du Canada",
@@ -1820,5 +1806,27 @@
     },
     "image": "images/kirikou-sorciere.jpg",
     "image_credit": "SensCritique"
+  },
+  {
+    "id": "livre-tisseron-mort-de-honte",
+    "titre": "Mort de honte. La BD m'a sauvé",
+    "auteur": "Serge Tisseron",
+    "isbn": "9782226441058",
+    "annee": 2019,
+    "categorie": "livre",
+    "themes": [
+      "honte",
+      "silence familial",
+      "témoignage"
+    ],
+    "resume": "À lire en complément, pas comme un livre sur l'inceste. Ce récit autobiographique du psychiatre Serge Tisseron ne parle pas de violences sexuelles : il raconte les hontes de son histoire (origines sociales, maladie, père ruiné) et un secret de famille qu'il a découvert en retrouvant une BD de jeunesse. Il est proposé ici pour les mécanismes qu'il décrit (la honte qui fait taire, les secrets transmis d'une génération à l'autre, la nécessité de nommer ce qui était indicible), que l'on retrouve chez de nombreuses victimes ; ce rapprochement vient de lectures critiques et n'est pas dans le texte de l'éditeur. Le livre est cité en note dans La Culture de l'inceste.",
+    "presentation": {
+      "texte": "Pour sortir de la honte, il faut accepter d'en passer par la rage. Sans elle, impossible de se reconstruire. Tel est le sens de ce récit autobiographique dans lequel Serge Tisseron évoque les hontes qui ont marqué son histoire : celle de ses origines sociales, d'une maladie vécue comme stigmatisante, d'un père écrasé par la faillite familiale. Car longtemps il a vécu avec ce sentiment sans en comprendre les causes réelles. Jusqu'à ce jour récent où, retrouvant une BD qu'il avait créée dans sa jeunesse, un secret enfoui se révèle à lui et lui donne la clé du mystère qui a nourri tout son travail. Le dessin l'a enfin sauvé de la honte. Dans la veine de Comment Hitchcock m'a guéri, ce récit-confidence dévoile la source inattendue des écrits de Serge Tisseron.",
+      "source": "Présentation de l'éditeur (Albin Michel)",
+      "url": "https://www.librairiesindependantes.com/product/9782226441058/"
+    },
+    "intensite": 1,
+    "image": "images/livre-tisseron-mort-de-honte.jpg",
+    "image_credit": "Librairies indépendantes"
   }
 ]
