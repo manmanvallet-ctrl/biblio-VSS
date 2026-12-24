@@ -1764,5 +1764,19 @@
     "resume": "Résultats du sondage Ipsos de novembre 2020 commandé par l'association Face à l'inceste : 10 % des Français déclarent avoir été victimes d'inceste, soit 6,7 millions de personnes (78 % de femmes et 22 % d'hommes), et 32 % disent connaître au moins une victime dans leur entourage. Le dossier compare avec les sondages de 2009 (2 millions) et de 2015 (4 millions).",
     "intensite": 1,
     "lien": "https://facealinceste.fr/blog/enquete/le-nouveau-chiffre-de-l-inceste-en-france"
+  },
+  {
+    "id": "art-salmona-memoire-traumatique",
+    "titre": "La mémoire traumatique en bref",
+    "auteur": "Dre Muriel Salmona (Mémoire Traumatique et Victimologie)",
+    "annee": 2008,
+    "categorie": "article",
+    "themes": [
+      "psychotraumatisme",
+      "mémoire traumatique"
+    ],
+    "resume": "Page de référence de l'association Mémoire Traumatique et Victimologie, rédigée en 2008 d'après les travaux de la psychiatre Muriel Salmona. Elle définit la mémoire traumatique (souvenirs qui reviennent de façon intrusive, comme si les violences se rejouaient), explique comment le cerveau « disjoncte » face à des violences extrêmes, pourquoi apparaissent des conduites d'évitement et des conduites dissociantes, et comment la prise en charge permet de la « désamorcer ». Texte technique qui cite des conduites à risque, des auto-mutilations et des tentatives de suicide.",
+    "intensite": 2,
+    "lien": "https://www.memoiretraumatique.org/psychotraumatismes/memoire-traumatique.html"
   }
 ]
